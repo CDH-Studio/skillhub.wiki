@@ -1,7 +1,6 @@
-![45405a40-d518-4b6c-a454-fcbe8a6cadfd.png](files/fead777d-e701-4ad1-be50-b8a59d38cf2a/45405a40-d518-4b6c-a454-fcbe8a6cadfd.png)
-
+![Manager](https://github.com/CDH-Studio/skillhub/blob/master/Wiki%20Images/45405a40-d518-4b6c-a454-fcbe8a6cadfd.png)
 # Bill - The Manager
-
+  
 ## Background
 
 * Works as a product manager. Oversees the development of specific project(s) at Innovation Canada.
@@ -15,9 +14,9 @@
 * Needs to be able to quickly find a technology domain expert as backup for when their team runs into trouble.
 * Wants to be able to find other employees with different skills to complement those of the people they've managed previously.
 * Has to be able to identify which employees to use when planning resourcing for new projects.
-
-![1ee9a55e-f8a1-44da-b4e5-f04d12b798f1.png](files/910386fd-d8c5-442c-b628-4a60403ce3c0/1ee9a55e-f8a1-44da-b4e5-f04d12b798f1.png)
-
+  
+![Employee](https://github.com/CDH-Studio/skillhub/blob/master/Wiki%20Images/1ee9a55e-f8a1-44da-b4e5-f04d12b798f1.png)
+  
 # Sarah - The Employee
 
 ## Background
@@ -32,9 +31,9 @@
 
 * Find other developers to chat with at Innovation Canada; see what technologies other teams are using for their projects.
 * Find other developers they can ask questions to regarding problems they're running into with their projects.
-
-![40c4c38b-df0d-4b89-97b6-c45cc6a6a762.png](files/9487e9b9-69b0-4e13-9dec-c7d1646308f6/40c4c38b-df0d-4b89-97b6-c45cc6a6a762.png)
-
+  
+![Employee](https://github.com/CDH-Studio/skillhub/blob/master/Wiki%20Images/40c4c38b-df0d-4b89-97b6-c45cc6a6a762.png)
+  
 # Harold - The Executive
 
 ## Background
