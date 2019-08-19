@@ -1,7 +1,7 @@
 [Home](https://github.com/CDH-Studio/skillhub/wiki)  
 [Project Proposal](https://github.com/CDH-Studio/skillhub/wiki/Project-Proposal)  
 [Requirements/Project Planning](https://github.com/CDH-Studio/skillhub/wiki/Requirements-and-Project-Planning)  
-* [Opportunity Canvas](https://github.com/CDH-Studio/skillhub/wiki/Opportunity-Canvas)  
+* [  Opportunity Canvas](https://github.com/CDH-Studio/skillhub/wiki/Opportunity-Canvas)  
 * [User Personas](https://github.com/CDH-Studio/skillhub/wiki/User-Personas)  
 * [User Stories](https://github.com/CDH-Studio/skillhub/wiki/User-Stories)  
 * [Minimum Viable Product](https://github.com/CDH-Studio/skillhub/wiki/Minimum-Viable-Product)  
