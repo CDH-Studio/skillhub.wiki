@@ -84,4 +84,4 @@
 
 # Diagram View
 
-![Opportunity Canvas.JPG](files/d4313834-f62c-4efb-b77f-b2e8c1c8062b/Opportunity Canvas.JPG)
+![Opportunity Canvas](https://github.com/CDH-Studio/skillhub/blob/master/Wiki%20Images/Opportunity%20Canvas.JPG)
