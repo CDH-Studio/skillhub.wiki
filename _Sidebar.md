@@ -1,6 +1,6 @@
 [Home](https://github.com/CDH-Studio/skillhub/wiki)  
 [Project Proposal](https://github.com/CDH-Studio/skillhub/wiki/Project-Proposal)  
-[Requirements and Project Planning](https://github.com/CDH-Studio/skillhub/wiki/Requirements-and-Project-Planning)  
+[Requirements/Project Planning](https://github.com/CDH-Studio/skillhub/wiki/Requirements-and-Project-Planning)  
 * [Opportunity Canvas](https://github.com/CDH-Studio/skillhub/wiki/Opportunity-Canvas)  
 * [User Personas](https://github.com/CDH-Studio/skillhub/wiki/User-Personas)  
 * [User Stories](https://github.com/CDH-Studio/skillhub/wiki/User-Stories)  
