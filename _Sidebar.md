@@ -32,3 +32,7 @@
 &nbsp; ↳ &nbsp; [Tech Stack + Architecture](https://github.com/CDH-Studio/skillhub/wiki/Tech-Stack---Architecture)  
 &nbsp; ↳ &nbsp; [Domain Model](https://github.com/CDH-Studio/skillhub/wiki/Domain-Model)  
 &nbsp; ↳ &nbsp; [Contributor Predictions](https://github.com/CDH-Studio/skillhub/wiki/Contributor-Predictions-Architecture)  
+[R&D](https://github.com/CDH-Studio/skillhub/wiki/R&D)  
+&nbsp; ↳ &nbsp; [JIRA Web API (CDHSH-52)](https://github.com/CDH-Studio/skillhub/wiki/JIRA-Web-API-(CDHSH-52))  
+&nbsp; ↳ &nbsp; [Repository Scraping (CDHSH-17)](https://github.com/CDH-Studio/skillhub/wiki/Repository-Scraping-(CDHSH-17))  
+&nbsp; ↳ &nbsp; [Jira - Project Contributors Analysis](https://github.com/CDH-Studio/skillhub/wiki/Jira---Project-Contributors-Analysis) 
