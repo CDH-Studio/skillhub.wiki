@@ -12,6 +12,6 @@
 &nbsp; ↳ &nbsp; [Initial Interview Questions](https://github.com/CDH-Studio/skillhub/wiki/Initial-User-Interview-Questions)  
 [Meeting Notes (Non-Sprint)](https://github.com/CDH-Studio/skillhub/wiki/Meeting-Notes-(Non-Sprint))  
 &nbsp; ↳ &nbsp; [Mockup Idea Generation](https://github.com/CDH-Studio/skillhub/wiki/Mockup-Idea-Generation)  
-&nbsp; ↳ &nbsp; [Tech Stack + Architecture Review](https://github.com/CDH-Studio/skillhub/wiki/Tech-Stack---Architecture-Review)  
+&nbsp; ↳ &nbsp; [Tech Stack + Arch Review](https://github.com/CDH-Studio/skillhub/wiki/Tech-Stack---Architecture-Review)  
 &nbsp; ↳ &nbsp; [Extended Management Demo](https://github.com/CDH-Studio/skillhub/wiki/Extended-Management-Demo)  
-&nbsp; ↳ &nbsp; [Tech Stack Review with Jim Sellers](https://github.com/CDH-Studio/skillhub/wiki/Tech-Stack-Review-with-Jim-Sellers)  
+&nbsp; ↳ &nbsp; [Tech Stack Review w/ Jim Sellers](https://github.com/CDH-Studio/skillhub/wiki/Tech-Stack-Review-with-Jim-Sellers)  
