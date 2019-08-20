@@ -14,3 +14,6 @@
 * [Sprint 4](https://github.com/CDH-Studio/skillhub/wiki/Sprint-4)
   * [Goals](https://github.com/CDH-Studio/skillhub/wiki/Goals-(Sprint-4))
   * [Demo and Retrospective](https://github.com/CDH-Studio/skillhub/wiki/Demo-and-Retrospective-(Sprint-4))
+* [Sprint 5](https://github.com/CDH-Studio/skillhub/wiki/Sprint-5)
+  * [Goals](https://github.com/CDH-Studio/skillhub/wiki/Goals-(Sprint-5))
+  * [Demo and Retrospective](https://github.com/CDH-Studio/skillhub/wiki/Demo-and-Retrospective-(Sprint-5))
