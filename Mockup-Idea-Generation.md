@@ -22,56 +22,56 @@ The goal of this meeting was to get the team in a room with a whiteboard and sta
 
 # Collected Mockups
 
-![72a6087a-784a-423f-878a-40575a7b233f.png](files/9c595b12-8cb4-4bec-a17d-1ce789092abd/72a6087a-784a-423f-878a-40575a7b233f.png)
+![72a6087a-784a-423f-878a-40575a7b233f.png](https://github.com/CDH-Studio/skillhub/blob/master/Wiki%20Images/72a6087a-784a-423f-878a-40575a7b233f.png)
 
-![20190510_163442_HDR.jpg](files/db04624f-fa6d-4ad5-9f66-45639f69ddc2/20190510_163442_HDR.jpg)
+![20190510_163442_HDR.jpg](https://github.com/CDH-Studio/skillhub/blob/master/Wiki%20Images/20190510_163442_HDR.jpg)
 
-![20190510_163455_HDR.jpg](files/f1cb76a2-0e75-4878-a7cf-135ceca036d9/20190510_163455_HDR.jpg)
+![20190510_163455_HDR.jpg](https://github.com/CDH-Studio/skillhub/blob/master/Wiki%20Images/20190510_163455_HDR.jpg)
 
-![20190510_163501_HDR.jpg](files/8aeec414-9f66-442b-b55b-36442c83ccff/20190510_163501_HDR.jpg)
+![20190510_163501_HDR.jpg](https://github.com/CDH-Studio/skillhub/blob/master/Wiki%20Images/20190510_163501_HDR.jpg)
 
-![20190510_163507_HDR.jpg](files/c990378a-b194-43e9-b344-01fb99a090b0/20190510_163507_HDR.jpg)
+![20190510_163507_HDR.jpg](https://github.com/CDH-Studio/skillhub/blob/master/Wiki%20Images/20190510_163507_HDR.jpg)
 
-![20190510_163514_HDR.jpg](files/ffab6e88-a791-4600-b58e-ca3360ef5c0d/20190510_163514_HDR.jpg)
+![20190510_163514_HDR.jpg](https://github.com/CDH-Studio/skillhub/blob/master/Wiki%20Images/20190510_163514_HDR.jpg)
 
-![20190510_163525_HDR.jpg](files/1655995c-a314-4da2-bb89-cdea03bd8ace/20190510_163525_HDR.jpg)
+![20190510_163525_HDR.jpg](https://github.com/CDH-Studio/skillhub/blob/master/Wiki%20Images/20190510_163525_HDR.jpg)
 
-![20190510_163535_HDR.jpg](files/6d902ee1-ddc8-4b0d-89af-5fe32d3788e1/20190510_163535_HDR.jpg)
+![20190510_163535_HDR.jpg](https://github.com/CDH-Studio/skillhub/blob/master/Wiki%20Images/20190510_163535_HDR.jpg)
 
-![20190510_163603_HDR.jpg](files/96ed03eb-d733-436e-8900-ba39a98681ae/20190510_163603_HDR.jpg)
+![20190510_163603_HDR.jpg](https://github.com/CDH-Studio/skillhub/blob/master/Wiki%20Images/20190510_163603_HDR.jpg)
 
-![20190510_163609_HDR.jpg](files/ed8fec30-978a-4d07-8bde-0d40a3cfce57/20190510_163609_HDR.jpg)
+![20190510_163609_HDR.jpg](https://github.com/CDH-Studio/skillhub/blob/master/Wiki%20Images/20190510_163609_HDR.jpg)
 
-![20190510_163623_HDR.jpg](files/ab83afc4-df7f-4781-8d0d-7eb2881725a8/20190510_163623_HDR.jpg)
+![20190510_163623_HDR.jpg](https://github.com/CDH-Studio/skillhub/blob/master/Wiki%20Images/20190510_163623_HDR.jpg)
 
-![20190510_163630_HDR.jpg](files/62de3390-fc46-4180-b6df-29938dd673b4/20190510_163630_HDR.jpg)
+![20190510_163630_HDR.jpg](https://github.com/CDH-Studio/skillhub/blob/master/Wiki%20Images/20190510_163630_HDR.jpg)
 
 # Final Voted Mockups
 
 ## Landing Page
 
-![20190513_091725_HDR.jpg](files/35713a94-5c93-4556-8b06-b8506fe9fef6/20190513_091725_HDR.jpg)
+![20190513_091725_HDR.jpg](https://github.com/CDH-Studio/skillhub/blob/master/Wiki%20Images/20190513_091725_HDR.jpg)
 
 ## Login/Sign Up Page
 
-![20190513_102458_HDR.jpg](files/3f2e312d-efb1-4b9b-b142-4c4c9473670a/20190513_102458_HDR.jpg)
+![20190513_102458_HDR.jpg](https://github.com/CDH-Studio/skillhub/blob/master/Wiki%20Images/20190513_102458_HDR.jpg)
 
 ## Profile Page - User Info
 
-![ProfilePage_UserInfo.png](files/1e221a9d-6350-46e6-8838-3c698ed9db21/ProfilePage_UserInfo.png)
+![ProfilePage_UserInfo.png](https://github.com/CDH-Studio/skillhub/blob/master/Wiki%20Images/ProfilePage_UserInfo.png)
 
 ## Profile Page - Projects
 
-![20190513_091752_HDR.jpg](files/84856192-fe65-48c4-84fe-16d7238be8d9/20190513_091752_HDR.jpg)
+![20190513_091752_HDR.jpg](https://github.com/CDH-Studio/skillhub/blob/master/Wiki%20Images/20190513_091752_HDR.jpg)
 
 ## Profile Page - Skills
 
-![20190513_091804_HDR.jpg](files/4bf215a3-f710-43c3-a5e8-a5028aa8d5d3/20190513_091804_HDR.jpg)
+![20190513_091804_HDR.jpg](https://github.com/CDH-Studio/skillhub/blob/master/Wiki%20Images/20190513_091804_HDR.jpg)
 
 ## Project Page
 
-![ProjectPage_Overall.png](files/d2a18ace-f167-48cf-9a39-aedb0c92f44f/ProjectPage_Overall.png)
+![ProjectPage_Overall.png](https://github.com/CDH-Studio/skillhub/blob/master/Wiki%20Images/ProjectPage_Overall.png)
 
 ## Project Page - Changelog
 
-![20190513_091740_HDR.jpg](files/bab36e5a-5c09-455a-a50d-ca8d7acddc14/20190513_091740_HDR.jpg)
+![20190513_091740_HDR.jpg](https://github.com/CDH-Studio/skillhub/blob/master/Wiki%20Images/20190513_091740_HDR.jpg)
