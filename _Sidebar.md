@@ -31,4 +31,4 @@
 [Technical Solution Design](https://github.com/CDH-Studio/skillhub/wiki/Technical-Solution-Design)  
 &nbsp; ↳ &nbsp; [Tech Stack + Architecture](https://github.com/CDH-Studio/skillhub/wiki/Tech-Stack---Architecture)  
 &nbsp; ↳ &nbsp; [Domain Model](https://github.com/CDH-Studio/skillhub/wiki/Domain-Model)  
-&nbsp; ↳ &nbsp; [Contributor Predictions Architecture](https://github.com/CDH-Studio/skillhub/wiki/Contributor-Predictions-Architecture)  
+&nbsp; ↳ &nbsp; [Contributor Predictions](https://github.com/CDH-Studio/skillhub/wiki/Contributor-Predictions-Architecture)  
