@@ -28,4 +28,7 @@
 &nbsp; ↳ &nbsp; [Process Flow Diagram](https://github.com/CDH-Studio/skillhub/wiki/Process-Flow-Diagram)  
 &nbsp; ↳ &nbsp; [Mockups](https://github.com/CDH-Studio/skillhub/wiki/Mockups)  
 &nbsp; ↳ &nbsp; [Design Systems](https://github.com/CDH-Studio/skillhub/wiki/Design-System)  
-  
+[Technical Solution Design](https://github.com/CDH-Studio/skillhub/wiki/Technical-Solution-Design)  
+&nbsp; ↳ &nbsp; [Tech Stack + Architecture](https://github.com/CDH-Studio/skillhub/wiki/Tech-Stack---Architecture)  
+&nbsp; ↳ &nbsp; [Domain Model](https://github.com/CDH-Studio/skillhub/wiki/Domain-Model)  
+&nbsp; ↳ &nbsp; [Contributor Predictions Architecture](https://github.com/CDH-Studio/skillhub/wiki/Contributor-Predictions-Architecture)  
