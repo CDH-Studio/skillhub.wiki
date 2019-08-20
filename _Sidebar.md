@@ -15,3 +15,13 @@
 &nbsp; ↳ &nbsp; [Tech Stack + Arch Review](https://github.com/CDH-Studio/skillhub/wiki/Tech-Stack---Architecture-Review)  
 &nbsp; ↳ &nbsp; [Extended Mgmt Demo](https://github.com/CDH-Studio/skillhub/wiki/Extended-Management-Demo)  
 &nbsp; ↳ &nbsp; [Tech Stack Review w/ Jim](https://github.com/CDH-Studio/skillhub/wiki/Tech-Stack-Review-with-Jim-Sellers)  
+[Sprints](https://github.com/CDH-Studio/skillhub/wiki/Sprints)  
+&nbsp; ↳ &nbsp; [Daily Standup Template](https://github.com/CDH-Studio/skillhub/wiki/Daily-Standup-Template)  
+&nbsp; ↳ &nbsp; [Sprint 1](https://github.com/CDH-Studio/skillhub/wiki/Sprint-1)  
+&nbsp; ↳ &nbsp; [Sprint 2](https://github.com/CDH-Studio/skillhub/wiki/Sprint-2)  
+&nbsp; ↳ &nbsp; [Sprint 3](https://github.com/CDH-Studio/skillhub/wiki/Sprint-3)  
+&nbsp; ↳ &nbsp; [Sprint 4](https://github.com/CDH-Studio/skillhub/wiki/Sprint-4)  
+&nbsp; ↳ &nbsp; [Sprint 5](https://github.com/CDH-Studio/skillhub/wiki/Sprint-5)  
+&nbsp; ↳ &nbsp; [Sprint 6](https://github.com/CDH-Studio/skillhub/wiki/Sprint-6)  
+&nbsp; ↳ &nbsp; [Sprint 7](https://github.com/CDH-Studio/skillhub/wiki/Sprint-7)  
+  
