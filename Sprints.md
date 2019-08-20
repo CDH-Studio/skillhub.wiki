@@ -3,3 +3,7 @@
   * [Goals](https://github.com/CDH-Studio/skillhub/wiki/Goals)
   * [Daily Standups](https://github.com/CDH-Studio/skillhub/wiki/Daily-Standups)
   * [Demo and Retrospective](https://github.com/CDH-Studio/skillhub/wiki/Demo-and-Retrospective)
+* [Sprint 2](https://github.com/CDH-Studio/skillhub/wiki/Sprint-2)
+  * [Goals](https://github.com/CDH-Studio/skillhub/wiki/Goals-(Sprint-2))
+  * [Daily Standups](https://github.com/CDH-Studio/skillhub/wiki/Daily-Standups-(Sprint-2))
+  * [Demo and Retrospective](https://github.com/CDH-Studio/skillhub/wiki/Demo-and-Retrospective-(Sprint-2))
