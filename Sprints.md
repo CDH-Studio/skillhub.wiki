@@ -1,0 +1,5 @@
+* [Daily Standup Template](https://github.com/CDH-Studio/skillhub/wiki/Daily-Standup-Template)
+* [Sprint 1](https://github.com/CDH-Studio/skillhub/wiki/Sprint-1)
+  * [Goals](https://github.com/CDH-Studio/skillhub/wiki/Goals)
+  * [Daily Standups](https://github.com/CDH-Studio/skillhub/wiki/Daily-Standups)
+  * [Demo and Retrospective](https://github.com/CDH-Studio/skillhub/wiki/Demo-and-Retrospective)
