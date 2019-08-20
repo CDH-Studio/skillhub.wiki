@@ -24,4 +24,8 @@
 &nbsp; ↳ &nbsp; [Sprint 5](https://github.com/CDH-Studio/skillhub/wiki/Sprint-5)  
 &nbsp; ↳ &nbsp; [Sprint 6](https://github.com/CDH-Studio/skillhub/wiki/Sprint-6)  
 &nbsp; ↳ &nbsp; [Sprint 7](https://github.com/CDH-Studio/skillhub/wiki/Sprint-7)  
+[UI Concepts](https://github.com/CDH-Studio/skillhub/wiki/UI-Concepts)  
+&nbsp; ↳ &nbsp; [Process Flow Diagram](https://github.com/CDH-Studio/skillhub/wiki/Process-Flow-Diagram)  
+&nbsp; ↳ &nbsp; [Mockups](https://github.com/CDH-Studio/skillhub/wiki/Mockups)  
+&nbsp; ↳ &nbsp; [Design Systems](https://github.com/CDH-Studio/skillhub/wiki/Design-System)  
   
