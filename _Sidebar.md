@@ -14,4 +14,4 @@
 &nbsp; ↳ &nbsp; [Mockup Idea Generation](https://github.com/CDH-Studio/skillhub/wiki/Mockup-Idea-Generation)  
 &nbsp; ↳ &nbsp; [Tech Stack + Arch Review](https://github.com/CDH-Studio/skillhub/wiki/Tech-Stack---Architecture-Review)  
 &nbsp; ↳ &nbsp; [Extended Mgmt Demo](https://github.com/CDH-Studio/skillhub/wiki/Extended-Management-Demo)  
-&nbsp; ↳ &nbsp; [Tech Stack Review w/ Jim Sellers](https://github.com/CDH-Studio/skillhub/wiki/Tech-Stack-Review-with-Jim-Sellers)  
+&nbsp; ↳ &nbsp; [Tech Stack Review w/ Jim](https://github.com/CDH-Studio/skillhub/wiki/Tech-Stack-Review-with-Jim-Sellers)  
