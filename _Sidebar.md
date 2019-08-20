@@ -9,4 +9,4 @@
 &nbsp; ↳ &nbsp; [Project Website Outline](https://github.com/CDH-Studio/skillhub/wiki/Project-Website-Outline)  
 &nbsp; ↳ &nbsp; [Poster](https://github.com/CDH-Studio/skillhub/wiki/Poster)  
 [User Feedback](https://github.com/CDH-Studio/skillhub/wiki/User-Feedback)  
-&nbsp; ↳ &nbsp; [Initial User Interview Questions](https://github.com/CDH-Studio/skillhub/wiki/Initial-User-Interview-Questions)   
+&nbsp; ↳ &nbsp; [Initial Interview Questions](https://github.com/CDH-Studio/skillhub/wiki/Initial-User-Interview-Questions)   
