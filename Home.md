@@ -1,3 +1,3 @@
 Welcome to the Skillhub wiki!
 
-For more information on this project, visit [project.skillhub.ca](http://project.skillhub.ca)
+For an overview of our project, visit [our promotional site](https://liannus.github.io/Skillhub/).
